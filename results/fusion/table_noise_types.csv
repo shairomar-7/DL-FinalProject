@@ -1,0 +1,10 @@
+,,20 dB,10 dB,5 dB,0 dB,-5 dB
+white,audio,97.6,96.8,95.2,91.4,83.6
+white,audio+rule,97.3,96.6,95.2,91.8,84.7
+white,fusion_v2n,98.5,98.4,98.2,97.8,97.4
+babble,audio,91.4,63.4,49.2,37.6,27.1
+babble,audio+rule,93.3,72.9,60.4,48.9,37.2
+babble,fusion_v2n,97.9,91.2,82.5,72.1,62.2
+band,audio,97.5,97.0,96.6,95.9,94.8
+band,audio+rule,97.3,96.8,96.4,95.8,94.8
+band,fusion_v2n,98.5,98.4,98.4,98.3,98.2

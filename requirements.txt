@@ -1,9 +1,24 @@
+# Core (all notebooks; Colab already has torch, numpy, pandas, scipy, matplotlib, opencv)
 torch
 numpy
 pandas
+scipy
 soundfile
 librosa
 matplotlib
 mir_eval
 huggingface_hub
+# Audio expert (Kong et al.)
 piano_transcription_inference
+# V2N video expert (notebooks 06, 08)
+hydra-core
+omegaconf
+timm
+safetensors
+albumentations
+h5py
+opencv-python
+transformers
+# MIDI parsing (V2N checks)
+pretty_midi
+mido

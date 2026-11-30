@@ -1,0 +1,7 @@
+,,,clean,snr20,snr10,snr5,snr0,snr-5,babble20,babble10,babble5,babble0,babble-5,band20,band10,band5,band0,band-5
+trained on white,clean,fusion_v2n,98.6,98.5,98.4,98.2,97.8,97.4,97.9,91.2,82.5,72.1,62.2,98.5,98.4,98.4,98.3,98.2
+trained on white,clean,fusion_v2n_resid,98.8,98.7,98.5,98.2,97.7,96.7,98.1,92.5,85.7,76.9,67.9,98.7,98.6,98.5,98.4,98.2
+trained on white,occlude,fusion_v2n,98.3,98.2,97.9,97.4,96.2,93.9,96.8,85.3,74.7,63.4,53.0,98.2,98.1,97.9,97.7,97.3
+trained on white+babble,clean,fusion_v2n,98.6,98.5,98.5,98.3,98.0,97.8,98.5,98.2,97.9,97.7,97.4,98.5,98.5,98.4,98.4,98.3
+trained on white+babble,clean,fusion_v2n_resid,98.7,98.7,98.5,98.3,97.8,96.8,98.6,98.1,97.7,96.8,95.6,98.7,98.6,98.6,98.4,98.3
+trained on white+babble,occlude,fusion_v2n,98.2,98.1,97.8,97.3,96.0,93.6,97.5,94.4,91.9,89.0,85.4,98.1,98.0,97.9,97.6,97.3

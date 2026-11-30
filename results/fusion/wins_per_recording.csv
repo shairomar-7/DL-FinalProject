@@ -1,0 +1,5 @@
+video,clean,snr20,snr10,snr5,snr0,snr-5,babble20,babble10,babble5,babble0,babble-5,band20,band10,band5,band0,band-5
+clean,8,9,9,9,9,9,9,1,0,0,0,9,9,9,9,9
+drop30,8,9,9,9,9,9,9,0,0,0,0,9,9,9,9,9
+no_video,4,5,5,5,6,6,9,9,9,9,9,5,5,4,5,7
+occlude,8,9,9,9,9,9,9,6,0,0,0,9,9,9,9,9

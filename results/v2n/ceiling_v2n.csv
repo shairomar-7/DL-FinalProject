@@ -1,0 +1,7 @@
+snr,audio_recall,video_V2N_recall,either_recall,audio_missed,V2N_caught_of_audio_missed_%,audio_caught_of_V2N_missed_%
+clean,96.7,94.6,98.7,1383,59.0,75.2
+snr20,96.5,94.6,98.6,1469,60.4,74.5
+snr10,95.5,94.6,98.5,1887,66.5,72.3
+snr5,93.9,94.6,98.3,2567,72.7,69.3
+snr0,89.8,94.6,98.0,4317,80.8,63.6
+snr-5,79.7,94.6,97.5,8592,87.7,53.8
